@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHAHJADI COSMETIC & GENERAL STORE</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f7f7f7;
+    }
+    header {
+      background: #d63384;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+    }
+    .hero {
+      padding: 40px;
+      text-align: center;
+      background: white;
+    }
+    .hero h2 {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 18px;
+      color: #444;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>SHAHJADI COSMETIC & GENERAL STORE</header>
+
+  <section class="hero">
+    <h2>Welcome to Our Store</h2>
+    <p>Cosmetics • General Items • Daily Essentials</p>
+  </section>
+
+  <section class="products">
+    <div class="card">Cosmetics</div>
+    <div class="card">Skincare Products</div>
+    <div class="card">Haircare Items</div>
+    <div class="card">General Store Items</div>
+  </section>
+
+  <footer>
+    © 2025 Shahjadi Cosmetic & General Store. All Rights Reserved.
+  </footer>
+</body>
+</html>
